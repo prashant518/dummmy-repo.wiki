@@ -1,4 +1,4 @@
-****|sl no|student name|roll no|
+|sl no|student name|roll no|
 |-----|------------|-------|
 |01| Prashant P|553|
 |02|megharaj|527|
