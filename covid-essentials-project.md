@@ -35,3 +35,13 @@ materials required :
 * dc motor 60 rpm or (required one)
 * mask
 * pipes
+
+# design 3
+in this design 3 project we introduced one oxygen concentrator
+this works based on the PSA pressure swing adsorption
+which is seperation of multiple gases
+
+
+![](http://nevonprojects.com/wp-content/uploads/2021/05/nevon-o2-generator-3d-view.jpg)
+materials required : 
+
